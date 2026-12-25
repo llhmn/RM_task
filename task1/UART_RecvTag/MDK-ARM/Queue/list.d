@@ -1,0 +1,12 @@
+queue\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/list.c
+queue\list.o: D:\Users\aaa\AppData\Local\Keil_v5\ARM\AC5\Bin\..\include\stdlib.h
+queue\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+queue\list.o: D:\Users\aaa\AppData\Local\Keil_v5\ARM\AC5\Bin\..\include\stddef.h
+queue\list.o: D:\Users\aaa\AppData\Local\Keil_v5\ARM\AC5\Bin\..\include\stdint.h
+queue\list.o: ../Core/Inc/FreeRTOSConfig.h
+queue\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+queue\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+queue\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+queue\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+queue\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+queue\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
